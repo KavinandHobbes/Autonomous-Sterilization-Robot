@@ -1,0 +1,14 @@
+# Arduino build/editor files
+*.hex
+*.elf
+*.bin
+*.map
+*.o
+*.d
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
